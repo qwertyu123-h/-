@@ -84,3 +84,4 @@ dataroot ='./cora'
     
 cites = pd.read_csv(f'{dataroot}/cora.cites',sep='\t')
 print(cites)
+print("与考核2区分一下，重新存")
